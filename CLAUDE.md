@@ -30,8 +30,9 @@ Read this before changing anything in this repo. It is shared context for every 
 - Hero second sentence: "Today I focus on Cloud strategy, Cloud Native and AI." / "Hoy me enfoco en estrategia Cloud, Cloud Native e IA."
 - Profile photo is RC3_1602, cropped square, saved as `assets/headshot.jpg`.
 - The banner under the hero is the animated pixel-art Panama City skyline seen from the Cinta Costera (inline SVG with its own `<style>`).
+- Side projects shows four cards: etcd (featured), Contacts from business cards, Bicipasieros and Fitness dashboard. Home lab was removed and Dungeon Master is not shown.
 - Side projects link only to public GitHub repos that are worth showing. Confirm a repo is public before linking it. Which projects to show is José's call.
-- Featured projects (in this order): etcd (link to his PRs in etcd-io/website), Contactos desde tarjetas (`contactos-tarjetas` + live app), Bicipasieros (`bicipasieros-web` + `bicipasieros-sync`), Fitness dashboard (`fitness-dashboard-public`).
+- Project links: etcd → his PRs in etcd-io/website; Contacts → `contactos-tarjetas` + the live app; Bicipasieros → `bicipasieros-web` + `bicipasieros-sync`; Fitness → `fitness-dashboard-public`.
 - Bicipasieros and Fitness link to clean public copies with fresh history. The originals (`strava-app`, `bicipasieros-function`, `fitness-dashboard`) stay private because their history holds credentials or personal data. Never link or publish the originals.
 - Every card needs a link. Home lab was removed because it had none.
 - Dungeon Master is a fork, not his. Never feature it.
@@ -42,5 +43,5 @@ Read this before changing anything in this repo. It is shared context for every 
 ## Changelog / decisions
 
 - 2026-12-14: Site went live. Added Certifications from Credly. Removed the separate CKS chip. Talks reduced to AMALIAConf 2026. Community renamed and reduced to Cloud Native Panama, then ia² Latam and CAPATEC added. Teaching and "first steps upstream" text removed. Hero prompt changed to `jfcoronado@area51`. New profile photo (RC3_1602). Hero focus sentence rewritten. Plain banner replaced by the animated pixel-art skyline.
-- 2026-12-14 (Claude Code project): Projects now features etcd, Contactos, Bicipasieros and Fitness, all linked to public repos. Bicipasieros and Fitness got clean public copies (`bicipasieros-web`, `bicipasieros-sync`, `fitness-dashboard-public`) after a secret scan. Home lab card removed.
+- 2026-12-14 (Claude Code project, PRs 1 and 2): Side projects now feature etcd, with GitHub links for Contacts, Bicipasieros and Fitness; Home lab card removed; Dungeon Master left out. Bicipasieros and Fitness link to clean public copies (`bicipasieros-web`, `bicipasieros-sync`, `fitness-dashboard-public`) made after a secret scan.
 - 2026-12-15: Added this CLAUDE.md so the Claude Code project and the Claude Duet channel share the same context.
