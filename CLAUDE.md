@@ -18,6 +18,19 @@ Read this before changing anything in this repo. It is shared context for every 
 - Commit straight to `main` (Pages deploys from it). After pushing, check the live pages with a web fetch. Add a query like `?v=<commit>` to the URL to avoid a cached copy.
 - Talk to José in Spanish. The site itself stays in English, with the Spanish copy under `es/`.
 
+## Blog
+
+- English index: `blog/index.html` (https://jfcoronado.github.io/blog/). Spanish index: `es/blog/index.html`. Both are linked as "Blog" in the nav of the main pages.
+- Only José writes posts. Never invent a post, a draft or placeholder text for him.
+- To add a post:
+  1. Pick a slug like `2027-01-20-my-topic` (date first).
+  2. Copy `blog/_templates/post.en.html` to `blog/<slug>.html` and `blog/_templates/post.es.html` to `es/blog/<slug>.html`. Fill every `{{...}}`, and delete the template comment and the `robots noindex` line. If the post exists in only one language, point the language pill and the `hreflang` link of that post to the other language's blog index instead.
+  3. Add one line at the top of `<ul id="posts">` in each index (newest first):
+     `<li><a class="card" href="<slug>.html" style="display: block; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 24px; color: var(--fg); text-decoration: none"><span style="font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent)">Jan 20, 2027</span><span style="display: block; font-size: 21px; font-weight: 600; margin: 6px 0">Title</span><span style="display: block; font-size: 15px; color: var(--muted)">One-line summary.</span></a></li>`
+     (Spanish index: date as `20 ene 2027`.)
+  4. With the first post, delete the EMPTY STATE block in both indexes.
+- Post body styles live in `.post` in `assets/style.css`. Blog pages load it as `style.css?v=2`; bump that when you change `.post`.
+
 ## Content rules José set
 
 - Call him José, with the accent.
@@ -40,3 +53,4 @@ Read this before changing anything in this repo. It is shared context for every 
 - 2026-12-14: Site went live. Added Certifications from Credly. Removed the separate CKS chip. Talks reduced to AMALIAConf 2026. Community renamed and reduced to Cloud Native Panama, then ia² Latam and CAPATEC added. Teaching and "first steps upstream" text removed. Hero prompt changed to `jfcoronado@area51`. New profile photo (RC3_1602). Hero focus sentence rewritten. Plain banner replaced by the animated pixel-art skyline.
 - 2026-12-14 (Claude Code project, PRs 1 and 2): Side projects now feature etcd, with GitHub links for Contacts, Bicipasieros and Fitness; Home lab card removed; Dungeon Master left out.
 - 2026-12-15: Added this CLAUDE.md so the Claude Code project and the Claude Duet channel share the same context.
+- 2026-12-15: Added the blog (`/blog/` and `/es/blog/`), with post templates and an empty state; no posts yet.

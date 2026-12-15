@@ -1,0 +1,51 @@
+<!-- Template for an English post. Copy to blog/YYYY-MM-DD-slug.html and fill every {{...}}. Remove the robots noindex line. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>{{TITLE}} · José Coronado</title>
+<meta name="description" content="{{ONE-LINE SUMMARY}}">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="./{{SLUG}}.html">
+<link rel="alternate" hreflang="es" href="../es/blog/{{SLUG}}.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=2">
+</head>
+<body>
+<div style="background: var(--bg); color: var(--fg); font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; min-height: 100vh">
+
+<header style="max-width: 1080px; margin: 0 auto; padding: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
+<a href="../" style="font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 19px; color: var(--fg); text-decoration: none">José Coronado</a>
+<nav aria-label="Sections" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; font-size: 15px">
+<a href="../#sobre-mi" style="color: var(--muted); text-decoration: none; padding: 10px 0">About</a>
+<a href="../#certificaciones" style="color: var(--muted); text-decoration: none; padding: 10px 0">Certifications</a>
+<a href="../#charlas" style="color: var(--muted); text-decoration: none; padding: 10px 0">Talks</a>
+<a href="../#comunidad" style="color: var(--muted); text-decoration: none; padding: 10px 0">Community</a>
+<a href="../#proyectos" style="color: var(--muted); text-decoration: none; padding: 10px 0">Projects</a>
+<a href="./" aria-current="page" style="color: var(--fg); text-decoration: none; padding: 10px 0">Blog</a>
+<a href="../#contacto" style="color: var(--muted); text-decoration: none; padding: 10px 0">Contact</a>
+<a href="../es/blog/{{SLUG}}.html" aria-label="Leer en español" style="border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; color: var(--fg); text-decoration: none; font-weight: 600; font-size: 14px">ES</a>
+</nav>
+</header>
+
+<main style="max-width: 1080px; margin: 0 auto; padding: 40px 20px 56px">
+<article class="post" style="max-width: 720px">
+<p style="margin: 0 0 8px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent)"><time datetime="{YYYY-MM-DD}">{DATE}</time></p>
+<h1 style="margin: 0 0 16px; font-size: 38px; line-height: 1.15">{TITLE}</h1>
+<p class="lead">{ONE-LINE SUMMARY}</p>
+{BODY: paragraphs as <p>, sections as <h2>, code as <pre><code>}
+<p style="margin: 40px 0 0"><a href="./" style="font-weight: 600">← All posts</a></p>
+</article>
+</main>
+
+<footer style="max-width: 1080px; margin: 0 auto; padding: 24px 20px 40px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+<span>© 2026 José Coronado · Panama City</span>
+<span>English · Español · Português</span>
+</footer>
+</div>
+</body>
+</html>
