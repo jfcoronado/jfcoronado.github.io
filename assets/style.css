@@ -20,3 +20,13 @@ h2::before{content:"> ";color:var(--accent)}
 @keyframes rise{from{opacity:0;transform:translateY(28px)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 html{scroll-behavior:smooth}
+.post{font-size:18px;line-height:1.7}
+.post h2{font-size:26px;margin:40px 0 12px;line-height:1.25}
+.post h3{font-size:20px;margin:28px 0 8px}
+.post p,.post ul,.post ol{margin:0 0 18px}
+.post .lead{font-size:20px;color:var(--muted);margin:0 0 32px}
+.post code{font-family:'JetBrains Mono',monospace;font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.post pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;margin:0 0 20px}
+.post pre code{background:none;border:0;padding:0}
+.post blockquote{margin:0 0 18px;padding:4px 0 4px 16px;border-left:3px solid var(--accent);color:var(--muted)}
+.post img{max-width:100%;height:auto;border-radius:12px}
